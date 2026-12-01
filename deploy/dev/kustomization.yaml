@@ -8,4 +8,4 @@ resources:
   - cloudflared.yaml
 images:
   - name: ghcr.io/joex422/web-portfolio
-    newTag: dev-18f6dd6fb0503e447dad0bd0675cf674921211f5
+    newTag: dev-61269aa0bbc0cb065346f26e892f274baa93d169
