@@ -10,9 +10,9 @@ const kanit = Kanit({
 });
 
 export const metadata: Metadata = {
-  title: "Zaw Wana -- Platform / Site Reliability Engineer",
+  title: "Zaw Wana -- Senior Cloud DevOps Engineer",
   description:
-    "Zaw Wana is a Certified Kubernetes Administrator and Platform / Site Reliability Engineer in Singapore. Explore production platforms, GitOps delivery, IoT systems, and engineering experience.",
+    "Zaw Wana is a Certified Kubernetes Administrator and Senior Cloud DevOps Engineer in Singapore, working on Azure, GCC and SHIP-HATS. Explore production platforms, GitOps delivery, IoT systems, and engineering experience.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
