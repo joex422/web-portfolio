@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zaw Wana — Platform / Site Reliability Engineer",
+  title: "Zaw Wana — Senior Cloud DevOps Engineer",
   description:
     "Certified Kubernetes Administrator running production container platforms and Linux fleets. Kubernetes, OpenShift, Linux, observability, and infrastructure automation.",
 };
